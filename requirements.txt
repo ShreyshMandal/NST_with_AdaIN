@@ -1,11 +1,7 @@
 Flask
-Flask_Bootstrap
-flask_wtf
-numpy
-Pillow
-torch
-torchvision
-tqdm
-Werkzeug
+Flask-Bootstrap
+Flask-WTF
 WTForms
+Werkzeug
 gunicorn
+gradio_client

@@ -8,3 +8,4 @@ __pycache__/
 nst_code/test2017/
 nst_code/train_1/
 *.pth
+*.pth
