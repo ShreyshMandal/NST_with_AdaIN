@@ -1,0 +1,10 @@
+# Ignore Python bytecode directories
+
+
+
+__pycache__/
+.ipynb_checkpoints/
+.virtual_documents/
+nst_code/test2017/
+nst_code/train_1/
+*.pth
