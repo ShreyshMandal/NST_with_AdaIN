@@ -64,10 +64,10 @@ def index():
             try:
                 alpha = float(form.alpha.data)
                 temp_result_path = hf_client.predict(
-                    content_image=handle_file(content_path),
-                    style_image=handle_file(style_path),
-                    alpha=alpha,
-                    api_name="/predict"
+                content_image=handle_file(content_path),
+                style_image=handle_file(style_path),
+                alpha=alpha,
+                api_name="/style_transfer"
                 )
 
                 result_filename = 'stylized_' + content_filename
